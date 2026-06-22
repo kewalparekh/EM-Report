@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "file": "envelope",
+    "description": "NECB prescriptive building-envelope requirements by climate zone (max overall thermal transmittance and fenestration limits). Feeds future envelope compliance checking and TEDI reporting.",
+    "code_versions": ["NECB 2020", "NECB 2017"],
+    "default_version": "NECB 2020",
+    "units": {
+      "u_value": "W/(m2*K) maximum overall thermal transmittance",
+      "rsi_equivalent": "m2*K/W effective (= 1 / u_value)",
+      "fdwr_max": "fraction of above-grade wall area"
+    },
+    "tables": { "opaque_and_fenestration": "NECB Table 3.2.2.2", "fenestration_and_doors": "NECB Table 3.2.2.3" },
+    "verified": false,
+    "note": "IMPORTANT: values below are representative NECB-aligned placeholders and are NOT confirmed against the published NECB 2020 tables. Replace with the exact figures from NECB Table 3.2.2.2 / 3.2.2.3 for the project's climate zone before any compliance use."
+  },
+  "data": {
+    "NECB 2020": {
+      "4":  { "wall_u": 0.315, "roof_u": 0.193, "floor_u": 0.227, "fenestration_u": 1.90, "door_u": 1.90, "fdwr_max": 0.40, "slab_unheated_rsi": 0.00, "slab_heated_rsi": 1.96 },
+      "5":  { "wall_u": 0.278, "roof_u": 0.156, "floor_u": 0.183, "fenestration_u": 1.90, "door_u": 1.90, "fdwr_max": 0.40, "slab_unheated_rsi": 0.00, "slab_heated_rsi": 2.84 },
+      "6":  { "wall_u": 0.247, "roof_u": 0.138, "floor_u": 0.183, "fenestration_u": 1.90, "door_u": 1.90, "fdwr_max": 0.40, "slab_unheated_rsi": 0.00, "slab_heated_rsi": 2.84 },
+      "7A": { "wall_u": 0.210, "roof_u": 0.121, "floor_u": 0.162, "fenestration_u": 1.60, "door_u": 1.60, "fdwr_max": 0.40, "slab_unheated_rsi": 1.96, "slab_heated_rsi": 3.72 },
+      "7B": { "wall_u": 0.210, "roof_u": 0.121, "floor_u": 0.162, "fenestration_u": 1.60, "door_u": 1.60, "fdwr_max": 0.40, "slab_unheated_rsi": 1.96, "slab_heated_rsi": 3.72 },
+      "8":  { "wall_u": 0.183, "roof_u": 0.105, "floor_u": 0.142, "fenestration_u": 1.40, "door_u": 1.40, "fdwr_max": 0.40, "slab_unheated_rsi": 1.96, "slab_heated_rsi": 4.44 }
+    },
+    "NECB 2017": {
+      "4":  { "wall_u": 0.315, "roof_u": 0.193, "floor_u": 0.227, "fenestration_u": 1.90, "door_u": 1.90, "fdwr_max": 0.40, "slab_unheated_rsi": 0.00, "slab_heated_rsi": 1.96 },
+      "5":  { "wall_u": 0.278, "roof_u": 0.156, "floor_u": 0.183, "fenestration_u": 1.90, "door_u": 1.90, "fdwr_max": 0.40, "slab_unheated_rsi": 0.00, "slab_heated_rsi": 2.84 },
+      "6":  { "wall_u": 0.247, "roof_u": 0.138, "floor_u": 0.183, "fenestration_u": 2.20, "door_u": 2.20, "fdwr_max": 0.40, "slab_unheated_rsi": 0.00, "slab_heated_rsi": 2.84 },
+      "7A": { "wall_u": 0.210, "roof_u": 0.121, "floor_u": 0.162, "fenestration_u": 2.20, "door_u": 2.20, "fdwr_max": 0.40, "slab_unheated_rsi": 1.96, "slab_heated_rsi": 3.72 },
+      "7B": { "wall_u": 0.210, "roof_u": 0.121, "floor_u": 0.162, "fenestration_u": 2.20, "door_u": 2.20, "fdwr_max": 0.40, "slab_unheated_rsi": 1.96, "slab_heated_rsi": 3.72 },
+      "8":  { "wall_u": 0.183, "roof_u": 0.105, "floor_u": 0.142, "fenestration_u": 2.40, "door_u": 2.40, "fdwr_max": 0.40, "slab_unheated_rsi": 1.96, "slab_heated_rsi": 4.44 }
+    }
+  }
+}

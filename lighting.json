@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "file": "lighting",
+    "description": "NECB lighting reference library: building-area-method LPD allowances and exterior lighting values. Companion to the space-by-space values in space_types.json.",
+    "code_versions": ["NECB 2020"],
+    "default_version": "NECB 2020",
+    "units": { "building_area_lpd": "W/m2", "exterior_lpd": "W/m2 or W/m" },
+    "tables": { "building_area_method": "NECB Table 4.2.1.5", "space_by_space": "NECB Table 4.2.1.6 (see space_types.json)" },
+    "note": "Building-area-method values are representative; confirm against NECB 2020 Table 4.2.1.5 before compliance use."
+  },
+  "data": {
+    "NECB 2020": {
+      "building_area_method": {
+        "Office":     { "lpd": 7.6,  "source": "typical" },
+        "Retail":     { "lpd": 10.8, "source": "typical" },
+        "School":     { "lpd": 8.6,  "source": "typical" },
+        "Apartment":  { "lpd": 5.4,  "source": "typical" },
+        "Healthcare": { "lpd": 10.0, "source": "typical" },
+        "Warehouse":  { "lpd": 5.4,  "source": "typical" },
+        "Hotel":      { "lpd": 7.5,  "source": "typical" },
+        "Assembly":   { "lpd": 9.0,  "source": "typical" }
+      },
+      "exterior": {
+        "Parking lots and drives":     { "value": 1.6, "unit": "W/m2" },
+        "Walkways narrow (<3m)":       { "value": 3.3, "unit": "W/m" },
+        "Walkways wide / plaza":       { "value": 1.6, "unit": "W/m2" },
+        "Building entrance (canopy)":  { "value": 13.0,"unit": "W/m2" },
+        "Main entry doors":            { "value": 65.0,"unit": "W/m of door width" },
+        "Building facade":             { "value": 2.0, "unit": "W/m2" }
+      },
+      "controls": {
+        "occupancy_sensor_required": true,
+        "daylight_zone_controls_required": true,
+        "exterior_auto_shutoff_required": true
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "file": "ventilation",
+    "description": "Outdoor-air and exhaust rates keyed by ventilation_ref in space_types.json. NECB references the ventilation requirements of NBC / ASHRAE 62.1.",
+    "code_versions": ["NECB 2020"],
+    "default_version": "NECB 2020",
+    "units": {
+      "oa_per_person": "L/s/person",
+      "oa_per_area": "L/s/m2",
+      "exhaust_per_area": "L/s/m2"
+    },
+    "note": "Representative ASHRAE 62.1-aligned rates. Confirm against the ventilation standard adopted by the AHJ for the project."
+  },
+  "data": {
+    "NECB 2020": {
+      "office":         { "oa_per_person": 2.5, "oa_per_area": 0.3,  "exhaust_per_area": 0.0 },
+      "conference":     { "oa_per_person": 2.5, "oa_per_area": 0.3,  "exhaust_per_area": 0.0 },
+      "lobby":          { "oa_per_person": 2.5, "oa_per_area": 0.3,  "exhaust_per_area": 0.0 },
+      "corridor":       { "oa_per_person": 0.0, "oa_per_area": 0.3,  "exhaust_per_area": 0.0 },
+      "storage":        { "oa_per_person": 0.0, "oa_per_area": 0.6,  "exhaust_per_area": 0.0 },
+      "washroom":       { "oa_per_person": 0.0, "oa_per_area": 0.0,  "exhaust_per_area": 2.5 },
+      "mechanical":     { "oa_per_person": 0.0, "oa_per_area": 0.3,  "exhaust_per_area": 0.0 },
+      "parking":        { "oa_per_person": 0.0, "oa_per_area": 0.0,  "exhaust_per_area": 3.7 },
+      "retail":         { "oa_per_person": 3.8, "oa_per_area": 0.6,  "exhaust_per_area": 0.0 },
+      "classroom":      { "oa_per_person": 5.0, "oa_per_area": 0.6,  "exhaust_per_area": 0.0 },
+      "library":        { "oa_per_person": 2.5, "oa_per_area": 0.6,  "exhaust_per_area": 0.0 },
+      "gymnasium":      { "oa_per_person": 10.0,"oa_per_area": 0.3,  "exhaust_per_area": 0.0 },
+      "cafeteria":      { "oa_per_person": 3.8, "oa_per_area": 0.9,  "exhaust_per_area": 0.0 },
+      "dwelling":       { "oa_per_person": 0.0, "oa_per_area": 0.0,  "exhaust_per_area": 0.0, "oa_per_dwelling_ls": 18.0 },
+      "patient_room":   { "oa_per_person": 13.0,"oa_per_area": 0.0,  "exhaust_per_area": 0.0 },
+      "operating_room": { "oa_per_person": 30.0,"oa_per_area": 0.0,  "exhaust_per_area": 0.0 },
+      "waiting":        { "oa_per_person": 3.8, "oa_per_area": 0.3,  "exhaust_per_area": 0.0 },
+      "laboratory":     { "oa_per_person": 5.0, "oa_per_area": 0.9,  "exhaust_per_area": 5.0 },
+      "warehouse":      { "oa_per_person": 0.0, "oa_per_area": 0.3,  "exhaust_per_area": 0.0 },
+      "fitness":        { "oa_per_person": 10.0,"oa_per_area": 0.3,  "exhaust_per_area": 0.0 }
+    }
+  }
+}

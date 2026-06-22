@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "file": "space_types",
+    "description": "NECB space-type internal-load library. Page 2 dropdowns and Page 3 default loads read from here.",
+    "code_versions": ["NECB 2020", "NECB 2017"],
+    "default_version": "NECB 2020",
+    "units": {
+      "lpd": "W/m2",
+      "occupancy_density": "m2/person",
+      "equipment_density": "W/m2"
+    },
+    "value_sources": {
+      "necb2020": "Confirmed against published NECB 2020 space-by-space LPD figures.",
+      "typical": "Typical modelling default — verify against NECB 2020 Table 4.2.1.6.",
+      "modelling": "Occupancy and equipment densities are typical modelling assumptions, not prescribed NECB requirements."
+    }
+  },
+  "data": {
+    "NECB 2020": {
+      "Office": {
+        "Open Office":     { "lpd": 7.5,  "lpd_source": "typical",  "occupancy_density": 18.6, "equipment_density": 7.5,  "occupancy_schedule": "office_occ", "lighting_schedule": "office_lighting", "equipment_schedule": "office_equipment", "ventilation_ref": "office" },
+        "Private Office":  { "lpd": 8.0,  "lpd_source": "necb2020", "occupancy_density": 23.0, "equipment_density": 7.5,  "occupancy_schedule": "office_occ", "lighting_schedule": "office_lighting", "equipment_schedule": "office_equipment", "ventilation_ref": "office" },
+        "Conference Room": { "lpd": 9.7,  "lpd_source": "typical",  "occupancy_density": 2.5,  "equipment_density": 5.0,  "occupancy_schedule": "office_occ", "lighting_schedule": "office_lighting", "equipment_schedule": "office_equipment", "ventilation_ref": "conference" },
+        "Lobby":           { "lpd": 7.0,  "lpd_source": "necb2020", "occupancy_density": 10.0, "equipment_density": 2.0,  "occupancy_schedule": "office_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "office_equipment", "ventilation_ref": "lobby" },
+        "Corridor":        { "lpd": 4.4,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "corridor" },
+        "Storage":         { "lpd": 5.5,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 2.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "storage" },
+        "Washroom":        { "lpd": 6.8,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "washroom" }
+      },
+      "Retail": {
+        "Sales Area":      { "lpd": 11.3, "lpd_source": "necb2020", "occupancy_density": 6.7,  "equipment_density": 5.0,  "occupancy_schedule": "retail_occ", "lighting_schedule": "retail_lighting", "equipment_schedule": "retail_equipment", "ventilation_ref": "retail" },
+        "Storage":         { "lpd": 5.5,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 2.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "storage" },
+        "Back of House":   { "lpd": 5.5,  "lpd_source": "typical",  "occupancy_density": 27.9, "equipment_density": 5.0,  "occupancy_schedule": "retail_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "retail_equipment", "ventilation_ref": "storage" },
+        "Corridor":        { "lpd": 4.4,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "corridor" },
+        "Washroom":        { "lpd": 6.8,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "washroom" }
+      },
+      "School": {
+        "Classroom":       { "lpd": 7.6,  "lpd_source": "typical",  "occupancy_density": 3.7,  "equipment_density": 7.5,  "occupancy_schedule": "school_occ", "lighting_schedule": "school_lighting", "equipment_schedule": "school_equipment", "ventilation_ref": "classroom" },
+        "Library":         { "lpd": 8.3,  "lpd_source": "typical",  "occupancy_density": 10.0, "equipment_density": 7.5,  "occupancy_schedule": "school_occ", "lighting_schedule": "school_lighting", "equipment_schedule": "school_equipment", "ventilation_ref": "library" },
+        "Gymnasium":       { "lpd": 8.0,  "lpd_source": "typical",  "occupancy_density": 3.7,  "equipment_density": 2.0,  "occupancy_schedule": "school_occ", "lighting_schedule": "school_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "gymnasium" },
+        "Cafeteria":       { "lpd": 7.0,  "lpd_source": "typical",  "occupancy_density": 1.4,  "equipment_density": 10.0, "occupancy_schedule": "school_occ", "lighting_schedule": "school_lighting", "equipment_schedule": "kitchen_equipment", "ventilation_ref": "cafeteria" },
+        "Office":          { "lpd": 8.0,  "lpd_source": "necb2020", "occupancy_density": 23.0, "equipment_density": 7.5,  "occupancy_schedule": "office_occ", "lighting_schedule": "office_lighting", "equipment_schedule": "office_equipment", "ventilation_ref": "office" },
+        "Corridor":        { "lpd": 4.4,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "corridor" },
+        "Washroom":        { "lpd": 6.8,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "washroom" }
+      },
+      "Apartment": {
+        "Suite":           { "lpd": 5.0,  "lpd_source": "necb2020", "occupancy_density": 37.2, "equipment_density": 5.0,  "occupancy_schedule": "residential_occ", "lighting_schedule": "residential_lighting", "equipment_schedule": "residential_equipment", "ventilation_ref": "dwelling" },
+        "Corridor":        { "lpd": 4.4,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "corridor" },
+        "Amenity Space":   { "lpd": 6.3,  "lpd_source": "typical",  "occupancy_density": 9.3,  "equipment_density": 5.0,  "occupancy_schedule": "residential_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "lobby" },
+        "Lobby":           { "lpd": 7.0,  "lpd_source": "necb2020", "occupancy_density": 10.0, "equipment_density": 2.0,  "occupancy_schedule": "residential_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "lobby" },
+        "Storage":         { "lpd": 5.5,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 2.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "storage" }
+      },
+      "Healthcare": {
+        "Patient Room":    { "lpd": 6.7,  "lpd_source": "typical",  "occupancy_density": 9.3,  "equipment_density": 5.0,  "occupancy_schedule": "healthcare_occ", "lighting_schedule": "healthcare_lighting", "equipment_schedule": "healthcare_equipment", "ventilation_ref": "patient_room" },
+        "Operating Room":  { "lpd": 22.0, "lpd_source": "typical",  "occupancy_density": 5.0,  "equipment_density": 15.0, "occupancy_schedule": "healthcare_occ", "lighting_schedule": "healthcare_lighting", "equipment_schedule": "healthcare_equipment", "ventilation_ref": "operating_room" },
+        "Waiting Area":    { "lpd": 6.3,  "lpd_source": "typical",  "occupancy_density": 4.6,  "equipment_density": 2.0,  "occupancy_schedule": "healthcare_occ", "lighting_schedule": "healthcare_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "waiting" },
+        "Laboratory":      { "lpd": 11.3, "lpd_source": "typical",  "occupancy_density": 10.0, "equipment_density": 20.0, "occupancy_schedule": "healthcare_occ", "lighting_schedule": "healthcare_lighting", "equipment_schedule": "lab_equipment", "ventilation_ref": "laboratory" },
+        "Corridor":        { "lpd": 4.4,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "corridor" },
+        "Washroom":        { "lpd": 6.8,  "lpd_source": "necb2020", "occupancy_density": 92.9, "equipment_density": 1.0,  "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "washroom" }
+      },
+      "Warehouse": {
+        "Storage Area":    { "lpd": 5.5,  "lpd_source": "necb2020", "occupancy_density": 185.8, "equipment_density": 2.0, "occupancy_schedule": "warehouse_occ", "lighting_schedule": "warehouse_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "warehouse" },
+        "Loading Dock":    { "lpd": 5.5,  "lpd_source": "typical",  "occupancy_density": 185.8, "equipment_density": 2.0, "occupancy_schedule": "warehouse_occ", "lighting_schedule": "warehouse_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "warehouse" },
+        "Office":          { "lpd": 8.0,  "lpd_source": "necb2020", "occupancy_density": 23.0,  "equipment_density": 7.5, "occupancy_schedule": "office_occ", "lighting_schedule": "office_lighting", "equipment_schedule": "office_equipment", "ventilation_ref": "office" }
+      },
+      "Common / Support": {
+        "Corridor":             { "lpd": 4.4,  "lpd_source": "necb2020", "occupancy_density": 92.9,  "equipment_density": 1.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "corridor" },
+        "Washroom":             { "lpd": 6.8,  "lpd_source": "necb2020", "occupancy_density": 92.9,  "equipment_density": 1.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "washroom" },
+        "Stairway":             { "lpd": 5.3,  "lpd_source": "necb2020", "occupancy_density": 92.9,  "equipment_density": 1.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "corridor" },
+        "Storage":              { "lpd": 5.5,  "lpd_source": "necb2020", "occupancy_density": 92.9,  "equipment_density": 2.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "storage" },
+        "Electrical/Mechanical":{ "lpd": 4.6,  "lpd_source": "necb2020", "occupancy_density": 185.8, "equipment_density": 2.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "mechanical" },
+        "Lobby":                { "lpd": 7.0,  "lpd_source": "necb2020", "occupancy_density": 10.0,  "equipment_density": 2.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "lobby" },
+        "Parking Garage":       { "lpd": 1.5,  "lpd_source": "necb2020", "occupancy_density": 185.8, "equipment_density": 1.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "parking" },
+        "Lounge":               { "lpd": 6.3,  "lpd_source": "necb2020", "occupancy_density": 9.3,   "equipment_density": 5.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "lobby" },
+        "Multi-purpose Room":   { "lpd": 10.5, "lpd_source": "necb2020", "occupancy_density": 3.7,   "equipment_density": 5.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "conference" },
+        "Fitness Centre":       { "lpd": 9.6,  "lpd_source": "necb2020", "occupancy_density": 9.3,   "equipment_density": 5.0, "occupancy_schedule": "common_occ", "lighting_schedule": "common_lighting", "equipment_schedule": "common_equipment", "ventilation_ref": "fitness" }
+      }
+    },
+    "NECB 2017": {
+      "Office": {
+        "Open Office":     { "lpd": 8.5,  "lpd_source": "necb2017", "occupancy_density": 18.6, "equipment_density": 7.5, "occupancy_schedule": "office_occ", "lighting_schedule": "office_lighting", "equipment_schedule": "office_equipment", "ventilation_ref": "office" },
+        "Private Office":  { "lpd": 10.0, "lpd_source": "necb2017", "occupancy_density": 23.0, "equipment_density": 7.5, "occupancy_schedule": "office_occ", "lighting_schedule": "office_lighting", "equipment_schedule": "office_equipment", "ventilation_ref": "office" }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "file": "climate_zones",
+    "description": "Canadian city climate data. Selecting a city on Project Information auto-populates province, climate zone, HDD, CDD and a typical weather file.",
+    "code_versions": ["NECB 2020"],
+    "default_version": "NECB 2020",
+    "units": { "hdd18": "degree-days (base 18 C)", "cdd18": "degree-days (base 18 C)" },
+    "zone_bands_hdd": { "4": "< 3000", "5": "3000-3999", "6": "4000-4999", "7A": "5000-5999", "7B": "6000-6999", "8": ">= 7000" },
+    "note": "HDD/CDD are representative design values. Confirm against NECB Table C-1 or the project weather file."
+  },
+  "data": {
+    "NECB 2020": {
+      "Vancouver":     { "province": "BC", "zone": "4",  "hdd18": 2825, "cdd18": 40,  "weather_file": "CAN_BC_Vancouver.Intl.AP.718920_CWEC2020.epw" },
+      "Victoria":      { "province": "BC", "zone": "4",  "hdd18": 2650, "cdd18": 20,  "weather_file": "CAN_BC_Victoria.Intl.AP.717990_CWEC2020.epw" },
+      "Kelowna":       { "province": "BC", "zone": "5",  "hdd18": 3400, "cdd18": 240, "weather_file": "CAN_BC_Kelowna.AP.712030_CWEC2020.epw" },
+      "Toronto":       { "province": "ON", "zone": "5",  "hdd18": 3520, "cdd18": 360, "weather_file": "CAN_ON_Toronto.Intl.AP.716240_CWEC2020.epw" },
+      "Hamilton":      { "province": "ON", "zone": "5",  "hdd18": 3500, "cdd18": 300, "weather_file": "CAN_ON_Hamilton.AP.716180_CWEC2020.epw" },
+      "Windsor":       { "province": "ON", "zone": "5",  "hdd18": 3400, "cdd18": 460, "weather_file": "CAN_ON_Windsor.AP.715380_CWEC2020.epw" },
+      "Halifax":       { "province": "NS", "zone": "6",  "hdd18": 4000, "cdd18": 110, "weather_file": "CAN_NS_Halifax.Intl.AP.713950_CWEC2020.epw" },
+      "Fredericton":   { "province": "NB", "zone": "6",  "hdd18": 4670, "cdd18": 180, "weather_file": "CAN_NB_Fredericton.AP.717000_CWEC2020.epw" },
+      "Montreal":      { "province": "QC", "zone": "6",  "hdd18": 4200, "cdd18": 300, "weather_file": "CAN_QC_Montreal.Intl.AP.716270_CWEC2020.epw" },
+      "Ottawa":        { "province": "ON", "zone": "6",  "hdd18": 4500, "cdd18": 290, "weather_file": "CAN_ON_Ottawa.Intl.AP.716280_CWEC2020.epw" },
+      "St. John's":    { "province": "NL", "zone": "6",  "hdd18": 4800, "cdd18": 30,  "weather_file": "CAN_NL_St.Johns.AP.718010_CWEC2020.epw" },
+      "Thunder Bay":   { "province": "ON", "zone": "7A", "hdd18": 5650, "cdd18": 120, "weather_file": "CAN_ON_Thunder.Bay.AP.717490_CWEC2020.epw" },
+      "Quebec City":   { "province": "QC", "zone": "7A", "hdd18": 5080, "cdd18": 180, "weather_file": "CAN_QC_Quebec.City.AP.717140_CWEC2020.epw" },
+      "Calgary":       { "province": "AB", "zone": "7A", "hdd18": 5000, "cdd18": 60,  "weather_file": "CAN_AB_Calgary.Intl.AP.718770_CWEC2020.epw" },
+      "Edmonton":      { "province": "AB", "zone": "7A", "hdd18": 5120, "cdd18": 50,  "weather_file": "CAN_AB_Edmonton.Intl.AP.711230_CWEC2020.epw" },
+      "Regina":        { "province": "SK", "zone": "7A", "hdd18": 5600, "cdd18": 190, "weather_file": "CAN_SK_Regina.Intl.AP.718630_CWEC2020.epw" },
+      "Saskatoon":     { "province": "SK", "zone": "7A", "hdd18": 5700, "cdd18": 170, "weather_file": "CAN_SK_Saskatoon.AP.718660_CWEC2020.epw" },
+      "Winnipeg":      { "province": "MB", "zone": "7A", "hdd18": 5670, "cdd18": 230, "weather_file": "CAN_MB_Winnipeg.Intl.AP.718520_CWEC2020.epw" },
+      "Fort McMurray": { "province": "AB", "zone": "7B", "hdd18": 6250, "cdd18": 60,  "weather_file": "CAN_AB_Fort.McMurray.AP.716890_CWEC2020.epw" },
+      "Whitehorse":    { "province": "YT", "zone": "7B", "hdd18": 6580, "cdd18": 10,  "weather_file": "CAN_YT_Whitehorse.AP.719640_CWEC2020.epw" },
+      "Yellowknife":   { "province": "NT", "zone": "8",  "hdd18": 8170, "cdd18": 30,  "weather_file": "CAN_NT_Yellowknife.AP.719360_CWEC2020.epw" },
+      "Iqaluit":       { "province": "NU", "zone": "8",  "hdd18": 9970, "cdd18": 0,   "weather_file": "CAN_NU_Iqaluit.AP.719090_CWEC2020.epw" }
+    }
+  }
+}

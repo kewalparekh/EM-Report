@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "file": "dhw",
+    "description": "Domestic hot water demand assumptions by building type, for future automatic DHW reporting.",
+    "code_versions": ["NECB 2020"],
+    "default_version": "NECB 2020",
+    "units": {
+      "peak_flow_per_person": "L/day/person",
+      "peak_flow_per_area": "L/day/m2",
+      "supply_temp_c": "degrees Celsius"
+    },
+    "note": "Representative modelling assumptions. Verify against project program and NECB Section 6 service-water-heating requirements."
+  },
+  "data": {
+    "NECB 2020": {
+      "Office":     { "peak_flow_per_person": 4.0,  "peak_flow_per_area": null, "supply_temp_c": 55, "schedule": "office_occ" },
+      "School":     { "peak_flow_per_person": 6.0,  "peak_flow_per_area": null, "supply_temp_c": 55, "schedule": "school_occ" },
+      "Apartment":  { "peak_flow_per_person": 90.0, "peak_flow_per_area": null, "supply_temp_c": 55, "schedule": "residential_occ" },
+      "Retail":     { "peak_flow_per_person": 2.0,  "peak_flow_per_area": null, "supply_temp_c": 55, "schedule": "retail_occ" },
+      "Healthcare": { "peak_flow_per_person": 100.0,"peak_flow_per_area": null, "supply_temp_c": 60, "schedule": "healthcare_occ" },
+      "Warehouse":  { "peak_flow_per_person": 2.0,  "peak_flow_per_area": null, "supply_temp_c": 55, "schedule": "warehouse_occ" }
+    }
+  }
+}

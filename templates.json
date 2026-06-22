@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "file": "templates",
+    "description": "Predefined project templates. Selecting one seeds the space breakdown with typical area shares; NECB defaults, schedules and ventilation then resolve automatically through the library service.",
+    "note": "Area shares are starting points (fractions of gross floor area) — adjust to the real project."
+  },
+  "templates": {
+    "Office": {
+      "building_type": "Office",
+      "spaces": [
+        { "category": "Office", "subcategory": "Open Office",     "area_share": 0.55 },
+        { "category": "Office", "subcategory": "Private Office",   "area_share": 0.12 },
+        { "category": "Office", "subcategory": "Conference Room",  "area_share": 0.08 },
+        { "category": "Office", "subcategory": "Lobby",            "area_share": 0.05 },
+        { "category": "Office", "subcategory": "Corridor",         "area_share": 0.10 },
+        { "category": "Office", "subcategory": "Washroom",         "area_share": 0.05 },
+        { "category": "Common / Support", "subcategory": "Electrical/Mechanical", "area_share": 0.05 }
+      ]
+    },
+    "School": {
+      "building_type": "School / education",
+      "spaces": [
+        { "category": "School", "subcategory": "Classroom",  "area_share": 0.50 },
+        { "category": "School", "subcategory": "Library",    "area_share": 0.08 },
+        { "category": "School", "subcategory": "Gymnasium",  "area_share": 0.12 },
+        { "category": "School", "subcategory": "Cafeteria",  "area_share": 0.08 },
+        { "category": "School", "subcategory": "Office",     "area_share": 0.05 },
+        { "category": "School", "subcategory": "Corridor",   "area_share": 0.12 },
+        { "category": "School", "subcategory": "Washroom",   "area_share": 0.05 }
+      ]
+    },
+    "Apartment": {
+      "building_type": "Multi-unit residential",
+      "spaces": [
+        { "category": "Apartment", "subcategory": "Suite",         "area_share": 0.78 },
+        { "category": "Apartment", "subcategory": "Corridor",      "area_share": 0.10 },
+        { "category": "Apartment", "subcategory": "Amenity Space", "area_share": 0.04 },
+        { "category": "Apartment", "subcategory": "Lobby",         "area_share": 0.03 },
+        { "category": "Apartment", "subcategory": "Storage",       "area_share": 0.05 }
+      ]
+    },
+    "Retail": {
+      "building_type": "Retail / mercantile",
+      "spaces": [
+        { "category": "Retail", "subcategory": "Sales Area",    "area_share": 0.72 },
+        { "category": "Retail", "subcategory": "Storage",       "area_share": 0.12 },
+        { "category": "Retail", "subcategory": "Back of House",  "area_share": 0.10 },
+        { "category": "Retail", "subcategory": "Washroom",      "area_share": 0.06 }
+      ]
+    },
+    "Healthcare": {
+      "building_type": "Healthcare / hospital",
+      "spaces": [
+        { "category": "Healthcare", "subcategory": "Patient Room",   "area_share": 0.45 },
+        { "category": "Healthcare", "subcategory": "Operating Room", "area_share": 0.08 },
+        { "category": "Healthcare", "subcategory": "Waiting Area",   "area_share": 0.10 },
+        { "category": "Healthcare", "subcategory": "Laboratory",     "area_share": 0.10 },
+        { "category": "Healthcare", "subcategory": "Corridor",       "area_share": 0.17 },
+        { "category": "Healthcare", "subcategory": "Washroom",       "area_share": 0.10 }
+      ]
+    },
+    "Warehouse": {
+      "building_type": "Warehouse / storage",
+      "spaces": [
+        { "category": "Warehouse", "subcategory": "Storage Area", "area_share": 0.82 },
+        { "category": "Warehouse", "subcategory": "Loading Dock", "area_share": 0.10 },
+        { "category": "Warehouse", "subcategory": "Office",       "area_share": 0.08 }
+      ]
+    }
+  }
+}
